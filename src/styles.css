@@ -1,0 +1,31 @@
+@import "tailwindcss" source("../");
+
+:root {
+  color: #1d221f;
+  background: #f3f0e8;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, "Avenir Next", "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #d9c799;
+  color: #1d221f;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+code {
+  font-family: Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
